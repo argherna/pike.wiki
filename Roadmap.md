@@ -2,11 +2,11 @@
 
 ## Version 3
 
-### 3.1.0
+### 3.0.0
 
 Port to a self-contained Tomcat installation.
 
-### 3.2.0
+### 3.1.0
 
 Add a Dockerfile for easy deployment; add module-based JRE for small profile.
 
